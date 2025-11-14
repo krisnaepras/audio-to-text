@@ -1,0 +1,9 @@
+.venv/
+clean/
+file/
+transkrip/
+
+# Python cache
+__pycache__/
+*.pyc
+
